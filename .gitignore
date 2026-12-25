@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+output/
+.DS_Store
+
+# Saved web pages used while writing the parser
+/*.html
+/*_files/
+/tmp.txt
